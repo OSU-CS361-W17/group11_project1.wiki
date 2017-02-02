@@ -4,7 +4,7 @@ User Stories Cards:
 
 User Story 1:
 
-Card: 
+Card
 As a user, I would like to play the game of Battleship. To begin I should have a blank game-board and the computer should also have an empty board with ships placed on it by default.
 
 Conversation:

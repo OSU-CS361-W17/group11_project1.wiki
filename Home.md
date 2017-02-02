@@ -41,15 +41,15 @@ Card
 As a user I would like to fire at the computer board by using a fire button. I should also be allowed to select the appropriate row & column button to fire at a location on the computer's game board.
 
 Conversation
-#At the bottom of the webpage I would like a fire button
-#Near the bottom of the webpage I should be allowed to select the row I want to fire at (max 10)
-#Near the bottom of the webpage I should be allowed to select the column I want to fire at(max 10)
+At the bottom of the webpage I would like a fire button
+Near the bottom of the webpage I should be allowed to select the row I want to fire at (max 10)
+Near the bottom of the webpage I should be allowed to select the column I want to fire at(max 10)
 
 Confirmation
-#Check that the user is able to select the appropriate row & column and hit the fire button
-#The action of firing should contain a response to the user that tells them if their action was a hit or miss.
-#If their action was a hit then the user should be able to see the location on the computer's game Board where the hit occurred.
-#If their action was a miss then a simple message stating that to the user should display.
+Check that the user is able to select the appropriate row & column and hit the fire button
+The action of firing should contain a response to the user that tells them if their action was a hit or miss.
+If their action was a hit then the user should be able to see the location on the computer's game Board where the hit occurred.
+If their action was a miss then a simple message stating that to the user should display.
 _________________________________________________________________________________________________________________
 
 User Story 4:
@@ -58,13 +58,13 @@ Card
 As a user I would like the computer to fire at my game Board and let me know if any of my ships were hit or if the computer's shot missed.
 
 Conversation
-#After I have fired my shot, the computer should get a chance to fire at my game board using the same actions that I took earlier i.e using a row & a column to fire at.
-#I should be notified via a message on the webpage on whether the computer's shot was a hit or miss. 
-#If it was a hit I should be able to see which of my ships was hit and the remaining life line it has.
+After I have fired my shot, the computer should get a chance to fire at my game board using the same actions that I took earlier i.e using a row & a column to fire at.
+I should be notified via a message on the webpage on whether the computer's shot was a hit or miss. 
+If it was a hit I should be able to see which of my ships was hit and the remaining life line it has.
 
 Confirmation
-#Check that the user gets a message on the webpage notifying them if the computer's shot was a hit or miss. This action will take place after the user has had a chance to fire their own shot.
-#If the computer' shot was a hit then on the user game board the appropriate ship's health should decrease by 1 and the user should be able to see which one of their ships was hit.
+Check that the user gets a message on the webpage notifying them if the computer's shot was a hit or miss. This action will take place after the user has had a chance to fire their own shot.
+If the computer' shot was a hit then on the user game board the appropriate ship's health should decrease by 1 and the user should be able to see which one of their ships was hit.
 
 
 

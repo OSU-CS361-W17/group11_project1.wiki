@@ -27,10 +27,10 @@ As a user, I would like to place my ships on the game board via the following bu
 Conversation:
 
 Ship button should allow me to select the available ships such as Aircraftcarrier, battleship, destroyer, submarine & cruiser.
-Row button should allow me to select the rows available to place(max 10)
-Column button should allow me to select the columns to place (max 10)
-Orientation button should allow me to select either horizontal or vertical
-Place button should allow me to complete my action of placing the ships on my game Board
+Row button should allow me to select the rows available to place(max 10.
+Column button should allow me to select the columns to place (max 10).
+Orientation button should allow me to select either horizontal or vertical.
+Place button should allow me to complete my action of placing the ships on my game Board.
 
 Confirmation:
 
@@ -49,13 +49,13 @@ As a user I would like to fire at the computer board by using a fire button. I s
 
 Conversation:
 
-At the bottom of the webpage I would like a fire button
-Near the bottom of the webpage I should be allowed to select the row I want to fire at (max 10)
-Near the bottom of the webpage I should be allowed to select the column I want to fire at(max 10)
+At the bottom of the webpage I would like a fire button.
+Near the bottom of the webpage I should be allowed to select the row I want to fire at (max 10).
+Near the bottom of the webpage I should be allowed to select the column I want to fire at(max 10).
 
 Confirmation:
 
-Check that the user is able to select the appropriate row & column and hit the fire button
+Check that the user is able to select the appropriate row & column and hit the fire button.
 The action of firing should contain a response to the user that tells them if their action was a hit or miss.
 If their action was a hit then the user should be able to see the location on the computer's game Board where the hit occurred.
 If their action was a miss then a simple message stating that to the user should display.

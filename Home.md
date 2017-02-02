@@ -38,7 +38,7 @@ Check that the ship button allows a user to select the following ships from the 
 Check that the row button allows a user to select rows numbered 1 through 10.
 Check that the column button allows a user to select columns numbered 1 through 10.
 Check that the orientation button allows a user to select either horizontal or vertical orientation.
-Check that the place button allows a user to place ship. Example, if aircraftCarrier with the following attributes is selected 1row, 1column, horizontal then this should translate to that particular ship being displayed at that particular location on the user Game board. This holds true for all available ships.
+Check that the place button allows a user to place ship. Example, if aircraftCarrier with the following attributes is selected 1row, 1column, horizontal then this should translate to that particular ship being displayed at that particular location on the user Game board. This holds true for all available user ships.
 
 ________________________________________________________________________________________________________________
 User Story 3:

@@ -8,15 +8,11 @@ Card:
 As a user, I would like to play the game of Battleship. To begin I should have a blank game-board and the computer should also have an empty board with ships placed on it by default.
 
 Conversation:
-1) The game board will be a 10x10 grid on which I can place ships.The color of the board should be blue
-2) The computer board also gets the same 10x10 grid on which ships are placed by default.The color of the board will be blue. The default landing page of the game should be segregated by "Yours" & "Theirs" to represent the two sections of the game.
-3)Aircraftcarrier should have health 5, battleship 4, cruiser 3, destroyer 2, submarine 2.
-4)The computer gets the same health for all of their ships.
+The game board will be a 10x10 grid on which I can place ships.The color of the board should be blue.The computer board also gets the same 10x10 grid on which ships are placed by default.The color of the board will be blue. The default landing page of the game should be segregated by "Yours" & "Theirs" to represent the two sections of the game. Aircraftcarrier should have health 5, battleship 4, cruiser 3, destroyer 2, submarine 2. The computer gets the same health for all of their ships.
 
 Confirmation:
-1)When the web page localhost:4567 is loaded a 10x10 user game board & computer game board should load up without any errors.The computer board will have ships placed by default but are hidden to the user. 
-2)To confirm that the computer has ships placed by default one can navigate to localhost:4567/model and look at the JSON representation of the game state. 
-3)The board's color will be blue and a 10x10 grid for each will display with the appropriate "Yours" & "Theirs" section. 
+When the web page localhost:4567 is loaded a 10x10 user game board & computer game board should load up without any errors.The computer board will have ships placed by default but are hidden to the user. 
+To confirm that the computer has ships placed by default one can navigate to localhost:4567/model and look at the JSON representation of the game state. The board's color will be blue and a 10x10 grid for each will display with the appropriate "Yours" & "Theirs" section. 
 
 _______________________________________________________________________________________________________________
 User Story 2:

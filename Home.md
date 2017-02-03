@@ -44,8 +44,8 @@ ________________________________________________________________________________
 User Story 3:
 
 Card:
-
 As a user I would like to fire at the computer board by using a fire button. I should also be allowed to select the appropriate row & column button to fire at a location on the computer's game board.
+
 
 Conversation:
 

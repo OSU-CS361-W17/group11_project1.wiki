@@ -6,10 +6,11 @@ User Story 1:
 
 Card:
 
-As a user, I would like to play the game of Battleship. To begin I should have a blank game-board and the computer should also have an empty board with ships placed on it by default.
+As a user, i would like to have an empty board so that i can begin my game of battle ship. 
 
 Conversation:
 
+To begin I should have a blank game-board and the computer should also have an empty board with ships placed on it by default.
 The game board will be a 10x10 grid on which I can place ships.The color of the board should be blue.The computer board also gets the same 10x10 grid on which ships are placed by default.The color of the board will be blue. The default landing page of the game should be segregated by "Yours" & "Theirs" to represent the two sections of the game. Aircraftcarrier should have health 5, battleship 4, cruiser 3, destroyer 2, submarine 2. The computer gets the same health for all of their ships.
 
 Confirmation:
@@ -22,7 +23,7 @@ User Story 2:
 
 Card:
 
-As a user, I would like to place my ships on the game board via the following buttons: ship, row, column, orientation & place. 
+As a user, I would like to place my ships on the game board via the following buttons: ship, row, column, orientation & place so i may have my fleet ready to attack the opponent. 
 
 Conversation:
 
@@ -44,11 +45,10 @@ ________________________________________________________________________________
 User Story 3:
 
 Card:
-As a user I would like to fire at the computer board by using a fire button. I should also be allowed to select the appropriate row & column button to fire at a location on the computer's game board.
-
+As a user I would like to fire at an enemy board using a fire button. so I can try to sink a ship.
 
 Conversation:
-
+ I should also be allowed to select the appropriate row & column button to fire at a location on the computer's game board.
 At the bottom of the webpage I would like a fire button.
 Near the bottom of the webpage I should be allowed to select the row I want to fire at (max 10).
 Near the bottom of the webpage I should be allowed to select the column I want to fire at(max 10).
@@ -59,13 +59,14 @@ Check that the user is able to select the appropriate row & column and hit the f
 The action of firing should contain a response to the user that tells them if their action was a hit or miss.
 If their action was a hit then the user should be able to see the location on the computer's game Board where the hit occurred.
 If their action was a miss then a simple message stating that to the user should display.
+State changes to enemy turn.
 _________________________________________________________________________________________________________________
 
 User Story 4:
 
 Card:
 
-As a user I would like the computer to fire at my game Board and let me know if any of my ships were hit or if the computer's shot missed.
+As a user I would like the computer to fire at my game Board and let me know if any of my ships were hit or if the computer's shot missed so that the opponents turn will be played so i can get on with the game.
 
 Conversation:
 
@@ -77,6 +78,7 @@ Confirmation:
 
 Check that the user gets a message on the webpage notifying them if the computer's shot was a hit or miss. This action will take place after the user has had a chance to fire their own shot.
 If the computer' shot was a hit then on the user game board the appropriate ship's health should decrease by 1 and the user should be able to see which one of their ships was hit.
+The game state goes back to being the users turn.
 
 
 
